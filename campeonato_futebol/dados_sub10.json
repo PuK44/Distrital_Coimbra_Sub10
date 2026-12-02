@@ -1,0 +1,1904 @@
+{
+    "series": {
+        "SÉRIE A": {
+            "nome": "SÉRIE A",
+            "equipas": {
+                "1": {
+                    "id_num": 1,
+                    "nome": "Aa Arganil"
+                },
+                "2": {
+                    "id_num": 2,
+                    "nome": "Ad Lagares Beira"
+                },
+                "3": {
+                    "id_num": 3,
+                    "nome": "Ad Nogueirense"
+                },
+                "4": {
+                    "id_num": 4,
+                    "nome": "Ad Poiares"
+                },
+                "5": {
+                    "id_num": 5,
+                    "nome": "Aer Góis"
+                },
+                "6": {
+                    "id_num": 6,
+                    "nome": "Cd Lousanense"
+                },
+                "7": {
+                    "id_num": 7,
+                    "nome": "Fc Oliveira Hospital"
+                },
+                "8": {
+                    "id_num": 8,
+                    "nome": "Gd Moinhos"
+                },
+                "9": {
+                    "id_num": 9,
+                    "nome": "Gd Tabuense"
+                },
+                "10": {
+                    "id_num": 10,
+                    "nome": "Red School"
+                },
+                "11": {
+                    "id_num": 11,
+                    "nome": "União Fc"
+                }
+            },
+            "jogos": [
+                {
+                    "jornada": 1,
+                    "equipa_casa": 11,
+                    "equipa_fora": 8,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 1,
+                    "equipa_casa": 9,
+                    "equipa_fora": 2,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 1,
+                    "equipa_casa": 4,
+                    "equipa_fora": 1,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 1,
+                    "equipa_casa": 10,
+                    "equipa_fora": 5,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 1,
+                    "equipa_casa": 6,
+                    "equipa_fora": 7,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 3,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 7,
+                    "equipa_fora": 9,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 5,
+                    "equipa_fora": 11,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 2,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 1,
+                    "equipa_fora": 10,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 9,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 11,
+                    "equipa_fora": 1,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 6,
+                    "equipa_fora": 8,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 10,
+                    "equipa_fora": 2,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 7,
+                    "equipa_fora": 3,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 3,
+                    "equipa_fora": 9,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 2,
+                    "equipa_fora": 11,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 8,
+                    "equipa_fora": 7,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 4,
+                    "equipa_fora": 10,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 5,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 9,
+                    "equipa_fora": 10,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 3,
+                    "equipa_fora": 8,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 7,
+                    "equipa_fora": 5,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 11,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 6,
+                    "equipa_fora": 1,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 2,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 8,
+                    "equipa_fora": 9,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 1,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 10,
+                    "equipa_fora": 11,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 5,
+                    "equipa_fora": 3,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 9,
+                    "equipa_fora": 11,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 3,
+                    "equipa_fora": 1,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 6,
+                    "equipa_fora": 4,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 7,
+                    "equipa_fora": 2,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false,
+                    "adiado": true,
+                    "data_adiamento": "2026-12-01"
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 8,
+                    "equipa_fora": 5,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 1,
+                    "equipa_fora": 8,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 4,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 10,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 5,
+                    "equipa_fora": 9,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 2,
+                    "equipa_fora": 3,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 3,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 5,
+                    "equipa_fora": 1,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 8,
+                    "equipa_fora": 2,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 7,
+                    "equipa_fora": 10,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 6,
+                    "equipa_fora": 11,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 4,
+                    "equipa_fora": 8,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 10,
+                    "equipa_fora": 3,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 2,
+                    "equipa_fora": 5,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 11,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 9,
+                    "equipa_fora": 1,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 6,
+                    "equipa_fora": 9,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 1,
+                    "equipa_fora": 2,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 3,
+                    "equipa_fora": 11,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 5,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 8,
+                    "equipa_fora": 10,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                }
+            ]
+        },
+        "SÉRIE B": {
+            "nome": "SÉRIE B",
+            "equipas": {
+                "1": {
+                    "id_num": 1,
+                    "nome": "Académica Coimbra/Oaf"
+                },
+                "2": {
+                    "id_num": 2,
+                    "nome": "Académica Coimbra/Sf"
+                },
+                "3": {
+                    "id_num": 3,
+                    "nome": "Ad Briosa Talent"
+                },
+                "4": {
+                    "id_num": 4,
+                    "nome": "Ad N10"
+                },
+                "5": {
+                    "id_num": 5,
+                    "nome": "Ad Souselas"
+                },
+                "6": {
+                    "id_num": 6,
+                    "nome": "Adc Adémia"
+                },
+                "7": {
+                    "id_num": 7,
+                    "nome": "Esperança Ac"
+                },
+                "8": {
+                    "id_num": 8,
+                    "nome": "Gr Vigor Mocidade"
+                },
+                "9": {
+                    "id_num": 9,
+                    "nome": "Red Eagle"
+                },
+                "10": {
+                    "id_num": 10,
+                    "nome": "União 1919"
+                }
+            },
+            "jogos": [
+                {
+                    "jornada": 1,
+                    "equipa_casa": 5,
+                    "equipa_fora": 8,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 1,
+                    "equipa_casa": 1,
+                    "equipa_fora": 3,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 1,
+                    "equipa_casa": 2,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 1,
+                    "equipa_casa": 6,
+                    "equipa_fora": 10,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 9,
+                    "equipa_fora": 1,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 4,
+                    "equipa_fora": 5,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 3,
+                    "equipa_fora": 2,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 7,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 1,
+                    "equipa_fora": 10,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 5,
+                    "equipa_fora": 3,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 2,
+                    "equipa_fora": 9,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 8,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 3,
+                    "equipa_fora": 8,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 9,
+                    "equipa_fora": 5,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 10,
+                    "equipa_fora": 2,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 7,
+                    "equipa_fora": 1,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 2,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 4,
+                    "equipa_fora": 3,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 5,
+                    "equipa_fora": 10,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 1,
+                    "equipa_fora": 6,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 8,
+                    "equipa_fora": 9,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 9,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 7,
+                    "equipa_fora": 5,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 6,
+                    "equipa_fora": 2,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 10,
+                    "equipa_fora": 8,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 5,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 4,
+                    "equipa_fora": 10,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 8,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 3,
+                    "equipa_fora": 9,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 6,
+                    "equipa_fora": 8,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 10,
+                    "equipa_fora": 3,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 7,
+                    "equipa_fora": 4,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 1,
+                    "equipa_fora": 2,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 3,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 4,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 5,
+                    "equipa_fora": 1,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 9,
+                    "equipa_fora": 10,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 1,
+                    "equipa_fora": 8,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 7,
+                    "equipa_fora": 9,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 6,
+                    "equipa_fora": 3,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 2,
+                    "equipa_fora": 5,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 10,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 9,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 8,
+                    "equipa_fora": 2,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 4,
+                    "equipa_fora": 1,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                }
+            ]
+        },
+        "SÉRIE C": {
+            "nome": "SÉRIE C",
+            "equipas": {
+                "1": {
+                    "id_num": 1,
+                    "nome": "Academia \"Os Marialvas\""
+                },
+                "2": {
+                    "id_num": 2,
+                    "nome": "Adcr Pereira"
+                },
+                "3": {
+                    "id_num": 3,
+                    "nome": "Ançã Fc"
+                },
+                "4": {
+                    "id_num": 4,
+                    "nome": "Ar Casaense"
+                },
+                "5": {
+                    "id_num": 5,
+                    "nome": "Cf Os Marialvas"
+                },
+                "6": {
+                    "id_num": 6,
+                    "nome": "Cl. Condeixa"
+                },
+                "7": {
+                    "id_num": 7,
+                    "nome": "Febres Sc"
+                },
+                "8": {
+                    "id_num": 8,
+                    "nome": "Núcleo Sporting Ançã"
+                },
+                "9": {
+                    "id_num": 9,
+                    "nome": "Sc Povoense"
+                },
+                "10": {
+                    "id_num": 10,
+                    "nome": "Sc Ribeirense"
+                }
+            },
+            "jogos": [
+                {
+                    "jornada": 1,
+                    "equipa_casa": 1,
+                    "equipa_fora": 9,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 1,
+                    "equipa_casa": 8,
+                    "equipa_fora": 4,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 1,
+                    "equipa_casa": 6,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 1,
+                    "equipa_casa": 5,
+                    "equipa_fora": 2,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 7,
+                    "equipa_fora": 1,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 9,
+                    "equipa_fora": 5,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 3,
+                    "equipa_fora": 6,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 2,
+                    "equipa_fora": 8,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 6,
+                    "equipa_fora": 10,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 7,
+                    "equipa_fora": 3,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 8,
+                    "equipa_fora": 9,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 1,
+                    "equipa_fora": 5,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 5,
+                    "equipa_fora": 8,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 4,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 10,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 3,
+                    "equipa_fora": 1,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 6,
+                    "equipa_fora": 2,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 7,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 3,
+                    "equipa_fora": 10,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 1,
+                    "equipa_fora": 8,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 2,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 4,
+                    "equipa_fora": 3,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 9,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 10,
+                    "equipa_fora": 1,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 6,
+                    "equipa_fora": 5,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 7,
+                    "equipa_fora": 9,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false,
+                    "adiado": true,
+                    "data_adiamento": "2026-12-09"
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 3,
+                    "equipa_fora": 2,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 10,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false,
+                    "adiado": true,
+                    "data_adiamento": "2026-12-03"
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 2,
+                    "equipa_fora": 10,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 8,
+                    "equipa_fora": 6,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 4,
+                    "equipa_fora": 1,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 9,
+                    "equipa_fora": 3,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 5,
+                    "equipa_fora": 7,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 10,
+                    "equipa_fora": 9,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 3,
+                    "equipa_fora": 5,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 4,
+                    "equipa_fora": 2,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 7,
+                    "equipa_fora": 8,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 9,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 5,
+                    "equipa_fora": 10,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 1,
+                    "equipa_fora": 2,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 8,
+                    "equipa_fora": 3,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 6,
+                    "equipa_fora": 1,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 10,
+                    "equipa_fora": 8,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 4,
+                    "equipa_fora": 5,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 2,
+                    "equipa_fora": 9,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                }
+            ]
+        },
+        "SÉRIE D": {
+            "nome": "SÉRIE D",
+            "equipas": {
+                "1": {
+                    "id_num": 1,
+                    "nome": "Ac Montemorense"
+                },
+                "2": {
+                    "id_num": 2,
+                    "nome": "Acr Seixo Mira"
+                },
+                "3": {
+                    "id_num": 3,
+                    "nome": "Ad Ala-Arriba"
+                },
+                "4": {
+                    "id_num": 4,
+                    "nome": "Cd Carapinheirense"
+                },
+                "5": {
+                    "id_num": 5,
+                    "nome": "Cd Gambo"
+                },
+                "6": {
+                    "id_num": 6,
+                    "nome": "Gc Figueirense"
+                },
+                "7": {
+                    "id_num": 7,
+                    "nome": "Gd Cova-Gala"
+                },
+                "8": {
+                    "id_num": 8,
+                    "nome": "Gd Maiorca"
+                },
+                "9": {
+                    "id_num": 9,
+                    "nome": "Gd Os Águias"
+                },
+                "10": {
+                    "id_num": 10,
+                    "nome": "Gd Pm - Touring 1970"
+                },
+                "11": {
+                    "id_num": 11,
+                    "nome": "Naval 1893"
+                },
+                "12": {
+                    "id_num": 12,
+                    "nome": "Ud Tocha"
+                }
+            },
+            "jogos": [
+                {
+                    "jornada": 1,
+                    "equipa_casa": 3,
+                    "equipa_fora": 1,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 1,
+                    "equipa_casa": 7,
+                    "equipa_fora": 2,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 1,
+                    "equipa_casa": 4,
+                    "equipa_fora": 5,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 1,
+                    "equipa_casa": 10,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 1,
+                    "equipa_casa": 11,
+                    "equipa_fora": 12,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 2,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 12,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 9,
+                    "equipa_fora": 3,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 6,
+                    "equipa_fora": 11,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 2,
+                    "equipa_casa": 1,
+                    "equipa_fora": 8,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 10,
+                    "equipa_fora": 1,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 5,
+                    "equipa_fora": 2,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 4,
+                    "equipa_fora": 12,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 7,
+                    "equipa_fora": 6,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 3,
+                    "equipa_casa": 8,
+                    "equipa_fora": 9,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 3,
+                    "equipa_fora": 8,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 6,
+                    "equipa_fora": 4,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 1,
+                    "equipa_fora": 11,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 12,
+                    "equipa_fora": 5,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 4,
+                    "equipa_casa": 9,
+                    "equipa_fora": 10,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 7,
+                    "equipa_fora": 1,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 10,
+                    "equipa_fora": 3,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 2,
+                    "equipa_fora": 12,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 5,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 5,
+                    "equipa_casa": 11,
+                    "equipa_fora": 9,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 8,
+                    "equipa_fora": 10,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 3,
+                    "equipa_fora": 11,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 1,
+                    "equipa_fora": 4,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 9,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 6,
+                    "equipa_casa": 6,
+                    "equipa_fora": 2,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 5,
+                    "equipa_fora": 1,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 11,
+                    "equipa_fora": 8,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 4,
+                    "equipa_fora": 9,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 7,
+                    "equipa_fora": 3,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 7,
+                    "equipa_casa": 12,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 8,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false,
+                    "adiado": true,
+                    "data_adiamento": "2026-12-05"
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 3,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false,
+                    "adiado": true,
+                    "data_adiamento": "2026-12-19"
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 1,
+                    "equipa_fora": 2,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 9,
+                    "equipa_fora": 5,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 8,
+                    "equipa_casa": 10,
+                    "equipa_fora": 11,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 2,
+                    "equipa_fora": 9,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 5,
+                    "equipa_fora": 3,
+                    "golo_casa": 0,
+                    "golo_fora": 1,
+                    "realizado": true
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 4,
+                    "equipa_fora": 8,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 12,
+                    "equipa_fora": 1,
+                    "golo_casa": 1,
+                    "golo_fora": 0,
+                    "realizado": true
+                },
+                {
+                    "jornada": 9,
+                    "equipa_casa": 7,
+                    "equipa_fora": 10,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 10,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 11,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 9,
+                    "equipa_fora": 12,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 8,
+                    "equipa_fora": 5,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 1,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 10,
+                    "equipa_casa": 3,
+                    "equipa_fora": 2,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 12,
+                    "equipa_fora": 3,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 4,
+                    "equipa_fora": 11,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 6,
+                    "equipa_fora": 9,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 5,
+                    "equipa_fora": 10,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 11,
+                    "equipa_casa": 2,
+                    "equipa_fora": 8,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 12,
+                    "equipa_casa": 3,
+                    "equipa_fora": 6,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 12,
+                    "equipa_casa": 11,
+                    "equipa_fora": 5,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 12,
+                    "equipa_casa": 10,
+                    "equipa_fora": 2,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 12,
+                    "equipa_casa": 7,
+                    "equipa_fora": 4,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 12,
+                    "equipa_casa": 8,
+                    "equipa_fora": 12,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 13,
+                    "equipa_casa": 6,
+                    "equipa_fora": 8,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 13,
+                    "equipa_casa": 12,
+                    "equipa_fora": 10,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 13,
+                    "equipa_casa": 5,
+                    "equipa_fora": 7,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 13,
+                    "equipa_casa": 1,
+                    "equipa_fora": 9,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                },
+                {
+                    "jornada": 13,
+                    "equipa_casa": 2,
+                    "equipa_fora": 11,
+                    "golo_casa": 0,
+                    "golo_fora": 0,
+                    "realizado": false
+                }
+            ]
+        }
+    },
+    "fichas_lousanense": {},
+    "jogadores_extra_lousanense": []
+}
