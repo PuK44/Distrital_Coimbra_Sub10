@@ -118,6 +118,13 @@ else:
 
 e_admin = st.session_state["e_admin"]
 
+# Avisos de gravação (só para o admin): configuração em falta ou gravação recusada pelo GitHub
+if e_admin:
+    if not (gestor_dados.token and gestor_dados.repo):
+        st.warning("⚠️ GITHUB_TOKEN e/ou GITHUB_REPO não estão definidos nos Secrets desta app: os resultados NÃO ficam guardados.")
+    if st.session_state.get("erro_gravacao"):
+        st.error("❌ " + st.session_state["erro_gravacao"])
+
 # Indicador discreto de data/hora (fuso de Lisboa)
 agora = agora_lisboa()
 HOJE = agora.date()

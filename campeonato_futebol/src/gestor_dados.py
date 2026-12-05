@@ -45,6 +45,12 @@ class GestorDados:
             f.write(conteudo_json)
 
         # 2. Faz o commit automático no GitHub via API
+        st.session_state["erro_gravacao"] = None
+        if not (self.token and self.repo):
+            st.session_state["erro_gravacao"] = (
+                "Os Secrets GITHUB_TOKEN e/ou GITHUB_REPO não estão definidos nesta app: "
+                "o resultado só ficou guardado temporariamente e perde-se quando a app reiniciar."
+            )
         if self.token and self.repo:
             url_api = f"https://api.github.com/repos/{self.repo}/contents/{self.caminho_github}"
             headers = {
@@ -68,6 +74,25 @@ class GestorDados:
                 if sha:
                     payload["sha"] = sha
 
-                requests.put(url_api, headers=headers, json=payload)
+                res = requests.put(url_api, headers=headers, json=payload, timeout=30)
+                if res.status_code not in (200, 201):
+                    try:
+                        detalhe = res.json().get("message", "")
+                    except Exception:
+                        detalhe = res.text[:200]
+                    dicas = {
+                        401: "token inválido ou expirado",
+                        403: "o token não tem permissão de escrita (Contents: Read and write) neste repositório",
+                        404: "repositório não encontrado ou o token não tem acesso a ele (confirma GITHUB_REPO e o acesso do token)",
+                        409: "conflito ao atualizar o ficheiro; tenta de novo",
+                        422: "pedido recusado pelo GitHub (confirma GITHUB_BRANCH)",
+                    }
+                    dica = dicas.get(res.status_code, "")
+                    st.session_state["erro_gravacao"] = (
+                        f"O GitHub recusou a gravação (código {res.status_code}"
+                        f"{': ' + dica if dica else ''}). Resposta: {detalhe}. "
+                        "O resultado só ficou guardado temporariamente."
+                    )
             except Exception as e:
+                st.session_state["erro_gravacao"] = f"Erro ao guardar no GitHub: {e}"
                 st.error(f"Erro ao guardar no GitHub: {e}")
