@@ -1147,11 +1147,9 @@
                     "jornada": 7,
                     "equipa_casa": 7,
                     "equipa_fora": 9,
-                    "golo_casa": 0,
+                    "golo_casa": 1,
                     "golo_fora": 0,
-                    "realizado": false,
-                    "adiado": true,
-                    "data_adiamento": "2026-12-09"
+                    "realizado": true
                 },
                 {
                     "jornada": 7,
